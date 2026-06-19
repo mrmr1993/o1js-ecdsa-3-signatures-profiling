@@ -1,0 +1,9 @@
+=== backend: native ===
+analyzeMethods: 9952.6 ms
+rows: 138623  digest: 5f7ac5b0d2ba744a253252338b8885b1
+compile: 33451.0 ms
+prove (3 sigs in 1 proof): 60144.5 ms
+verify (standalone): 355.8 ms
+verify (program): 329.7 ms
+verify ok=false programVerifyOk=true
+=== done (native) ===

@@ -1,0 +1,53 @@
+=== backend: native ===
+analyzeMethods: 6049.6 ms
+rows: 92422  digest: 366c7424aa84374a6e44676117de5c18
+compile: 17762.6 ms
+/workspace_root/src/bindings/ocaml/jsoo_exports/overrides.js:57
+    if (err instanceof Error) throw err;
+    ^
+
+
+Error: Expected 2 <= 1
+    at v (ocaml/ocaml/camlinternalAtomic.ml:42:36)
+    at failwithf (ocaml/core_kernel/std_internal.ml:62:5)
+    at _izG_ (src/mina/src/lib/crypto/kimchi_backend/common/plonk_types.ml:19:13)
+    at var_of_fields (src/mina/src/lib/snarky/src/base/typ.ml:122:34)
+    at _kQk_ (src/mina/src/lib/snarky/src/base/typ.ml:293:19)
+    at var_of_fields (src/mina/src/lib/snarky/src/base/typ.ml:122:34)
+    at var_of_fields (src/mina/src/lib/snarky/src/base/typ.ml:122:34)
+    at _kQk_ (src/mina/src/lib/snarky/src/base/typ.ml:293:19)
+    at var_of_fields (src/mina/src/lib/snarky/src/base/typ.ml:122:34)
+    at var_of_fields (src/mina/src/lib/snarky/src/base/checked_runner.ml:218:20)
+    at <anonymous> (src/mina/src/lib/snarky/src/base/checked_runner.ml:64:22)
+    at run (src/mina/src/lib/snarky/src/base/snark0.ml:735:27)
+    at x (src/mina/src/lib/snarky/src/base/snark0.ml:1195:21)
+    at <anonymous> (src/mina/src/lib/crypto/kimchi_backend/common/plonk_types.ml:1649:3)
+    at else$0 (src/mina/src/lib/snarky/src/base/snark0.ml:1233:11)
+    at <anonymous> (src/mina/src/lib/crypto/pickles/wrap_main.ml:471:15)
+    at else$0 (src/mina/src/lib/snarky/src/base/snark0.ml:1233:11)
+    at step_keys (src/mina/src/lib/crypto/pickles/wrap_main.ml:154:20)
+    at func (src/mina/src/lib/concurrency/promise/js/promise.js:26:7)
+    at <anonymous> (src/mina/src/lib/crypto/pickles/wrap.ml:549:13)
+    at handle (src/mina/src/lib/snarky/src/base/snark0.ml:1220:9)
+    at _ikN_ (src/mina/src/lib/crypto/pickles/wrap.ml:563:27)
+    at mark_active (src/mina/src/lib/snarky/src/base/snark0.ml:1147:7)
+    at _kGF_ (src/mina/src/lib/snarky/src/base/snark0.ml:1333:7)
+    at state$0 (src/mina/src/lib/snarky/src/base/snark0.ml:740:7)
+    at _kT__ (src/mina/src/lib/snarky/src/base/runners.ml:409:9)
+    at handler (src/mina/src/lib/snarky/src/base/runners.ml:333:13)
+    at generate_witness_conv (src/mina/src/lib/snarky/src/base/runners.ml:412:9)
+    at <anonymous> (src/mina/src/lib/snarky/src/base/runners.ml:427:7)
+    at a (src/mina/src/lib/snarky/src/base/snark0.ml:1254:7)
+    at generate_witness_conv (src/mina/src/lib/snarky/src/base/snark0.ml:1331:51)
+    at <anonymous> (src/mina/src/lib/crypto/pickles/wrap.ml:563:27)
+    at time (src/mina/src/lib/crypto/pickles/common.ml:62:3)
+    at max_proofs_verified$0 (src/mina/src/lib/crypto/pickles/wrap.ml:513:5)
+    at tweak_statement$0 (src/mina/src/lib/crypto/pickles/wrap.ml:569:12)
+    at <anonymous> (src/mina/src/lib/concurrency/promise/js/promise.js:37:37)
+    at async withThreadPool (o1js/src/lib/proof-system/workers.ts:60:16)
+    at async prettifyStacktracePromise (o1js/src/lib/util/errors.ts:129:12)
+    at async Object.prove_ (o1js/src/lib/proof-system/zkprogram.ts:491:18)
+    at async timed (/tmp/ecdsa-profile/profile.ts:15:18)
+    at async <anonymous> (/tmp/ecdsa-profile/profile.ts:40:1)
+
+Node.js v22.19.0

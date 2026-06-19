@@ -1,0 +1,17 @@
+{
+  "name": "ecdsa-profile",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "profile:native": "O1JS_BACKEND=native node --expose-gc --import tsx profile.ts",
+    "profile:wasm": "O1JS_BACKEND=wasm node --expose-gc --import tsx profile.ts"
+  },
+  "dependencies": {
+    "@o1js/native-linux-x64": "^2.15.0",
+    "o1js": "^2.15.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.22.4"
+  }
+}

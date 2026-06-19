@@ -1,0 +1,9 @@
+=== backend: wasm ===
+analyzeMethods: 2903.8 ms
+rows: 46221  digest: d0f4f1d987923683410ebeeee0e3cca1
+compile: 35892.4 ms
+prove #1: 16397.2 ms
+prove #2: 15787.2 ms
+verify #1: 397.2 ms
+verify #2: 407.3 ms
+=== done (wasm) ===

@@ -1,0 +1,40 @@
+=== backend: wasm ===
+analyzeMethods: 9221.7 ms
+rows: 138623  digest: 5f7ac5b0d2ba744a253252338b8885b1
+compile: 27825.1 ms
+/workspace_root/src/bindings/ocaml/jsoo_exports/overrides.js:57
+    if (err instanceof Error) throw err;
+    ^
+
+
+RuntimeError: unreachable
+    at kimchi_wasm.wasm.std[5f3c9038abe6489d]::alloc::rust_oom::{closure#0} (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[6578]:0x5c6eee)
+    at kimchi_wasm.wasm.std[5f3c9038abe6489d]::sys::backtrace::__rust_end_short_backtrace::<std[5f3c9038abe6489d]::alloc::rust_oom::{closure#0}, !> (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[6960]:0x5c8987)
+    at kimchi_wasm.wasm.std[5f3c9038abe6489d]::alloc::rust_oom (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[6449]:0x5c5c33)
+    at kimchi_wasm.wasm.__rustc[b1c156c3cad71f26]::__rust_alloc_error_handler (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[6882]:0x5c8660)
+    at kimchi_wasm.wasm.alloc[e4f3d144e99f0649]::alloc::handle_alloc_error (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[6887]:0x5c86a2)
+    at kimchi_wasm.wasm.alloc[e4f3d144e99f0649]::raw_vec::handle_error (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[6645]:0x5c76e0)
+    at kimchi_wasm.wasm.<alloc[e4f3d144e99f0649]::raw_vec::RawVecInner<_>>::reserve::do_reserve_and_handle::<alloc[e4f3d144e99f0649]::alloc::Global> (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[5265]:0x5a3ef9)
+    at kimchi_wasm.wasm.<o1_utils[d49a027373058762]::serialization::SerdeAs as serde_with[41fc64ec241d8e2b]::ser::SerializeAs<ark_poly[8edb1ce71e3d18d3]::evaluations::univariate::Evaluations<ark_ff[a13e8b7b950a1af0]::fields::models::fp::Fp<ark_ff[a13e8b7b950a1af0]::fields::models::fp::montgomery_backend::MontBackend<mina_curves[3dcfccd3d8eed801]::pasta::fields::fp::FqConfig, 4usize>, 4usize>, ark_poly[8edb1ce71e3d18d3]::domain::radix2::Radix2EvaluationDomain<ark_ff[a13e8b7b950a1af0]::fields::models::fp::Fp<ark_ff[a13e8b7b950a1af0]::fields::models::fp::montgomery_backend::MontBackend<mina_curves[3dcfccd3d8eed801]::pasta::fields::fp::FqConfig, 4usize>, 4usize>>>>>::serialize_as::<&mut rmp_serde[f1fcf3a1ac4e2ca5]::encode::Serializer<&mut alloc[e4f3d144e99f0649]::vec::Vec<u8>>> (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[2613]:0x4cc613)
+    at kimchi_wasm.wasm.<alloc[e4f3d144e99f0649]::vec::Vec<o1_utils[d49a027373058762]::serialization::SerdeAs> as serde_with[41fc64ec241d8e2b]::ser::SerializeAs<alloc[e4f3d144e99f0649]::vec::Vec<ark_poly[8edb1ce71e3d18d3]::evaluations::univariate::Evaluations<ark_ff[a13e8b7b950a1af0]::fields::models::fp::Fp<ark_ff[a13e8b7b950a1af0]::fields::models::fp::montgomery_backend::MontBackend<mina_curves[3dcfccd3d8eed801]::pasta::fields::fp::FqConfig, 4usize>, 4usize>, ark_poly[8edb1ce71e3d18d3]::domain::radix2::Radix2EvaluationDomain<ark_ff[a13e8b7b950a1af0]::fields::models::fp::Fp<ark_ff[a13e8b7b950a1af0]::fields::models::fp::montgomery_backend::MontBackend<mina_curves[3dcfccd3d8eed801]::pasta::fields::fp::FqConfig, 4usize>, 4usize>>>>>>::serialize_as::<&mut rmp_serde[f1fcf3a1ac4e2ca5]::encode::Serializer<&mut alloc[e4f3d144e99f0649]::vec::Vec<u8>>> (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[4865]:0x58e6f8)
+    at kimchi_wasm.wasm.<kimchi[4ec846ab305322d3]::circuits::lookup::index::LookupConstraintSystem<ark_ff[a13e8b7b950a1af0]::fields::models::fp::Fp<ark_ff[a13e8b7b950a1af0]::fields::models::fp::montgomery_backend::MontBackend<mina_curves[3dcfccd3d8eed801]::pasta::fields::fp::FqConfig, 4usize>, 4usize>> as serde[235ce3947ecc5304]::ser::Serialize>::serialize::<&mut rmp_serde[f1fcf3a1ac4e2ca5]::encode::Serializer<&mut alloc[e4f3d144e99f0649]::vec::Vec<u8>>> (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[259]:0x1d880d)
+    at kimchi_wasm.wasm.<&mut rmp_serde[f1fcf3a1ac4e2ca5]::encode::Serializer<&mut alloc[e4f3d144e99f0649]::vec::Vec<u8>> as serde[235ce3947ecc5304]::ser::Serializer>::serialize_newtype_variant::<core[56cb65ee1434da58]::option::Option<kimchi[4ec846ab305322d3]::circuits::lookup::index::LookupConstraintSystem<ark_ff[a13e8b7b950a1af0]::fields::models::fp::Fp<ark_ff[a13e8b7b950a1af0]::fields::models::fp::montgomery_backend::MontBackend<mina_curves[3dcfccd3d8eed801]::pasta::fields::fp::FqConfig, 4usize>, 4usize>>>> (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[4771]:0x588c48)
+    at kimchi_wasm.wasm.<core[56cb65ee1434da58]::result::Result<core[56cb65ee1434da58]::option::Option<kimchi[4ec846ab305322d3]::circuits::lookup::index::LookupConstraintSystem<ark_ff[a13e8b7b950a1af0]::fields::models::fp::Fp<ark_ff[a13e8b7b950a1af0]::fields::models::fp::montgomery_backend::MontBackend<mina_curves[3dcfccd3d8eed801]::pasta::fields::fp::FqConfig, 4usize>, 4usize>>>, kimchi[4ec846ab305322d3]::circuits::lookup::index::LookupError> as serde[235ce3947ecc5304]::ser::Serialize>::serialize::<&mut rmp_serde[f1fcf3a1ac4e2ca5]::encode::Serializer<&mut alloc[e4f3d144e99f0649]::vec::Vec<u8>>> (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[4437]:0x5735bb)
+    at kimchi_wasm.wasm.<rmp_serde[f1fcf3a1ac4e2ca5]::encode::Compound<&mut alloc[e4f3d144e99f0649]::vec::Vec<u8>, rmp_serde[f1fcf3a1ac4e2ca5]::config::DefaultConfig> as serde[235ce3947ecc5304]::ser::SerializeStruct>::serialize_field::<alloc[e4f3d144e99f0649]::sync::Arc<o1_utils[d49a027373058762]::lazy_cache::LazyCache<core[56cb65ee1434da58]::result::Result<core[56cb65ee1434da58]::option::Option<kimchi[4ec846ab305322d3]::circuits::lookup::index::LookupConstraintSystem<ark_ff[a13e8b7b950a1af0]::fields::models::fp::Fp<ark_ff[a13e8b7b950a1af0]::fields::models::fp::montgomery_backend::MontBackend<mina_curves[3dcfccd3d8eed801]::pasta::fields::fp::FqConfig, 4usize>, 4usize>>>, kimchi[4ec846ab305322d3]::circuits::lookup::index::LookupError>>>> (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[3545]:0x52e2d2)
+    at kimchi_wasm.wasm.<kimchi[4ec846ab305322d3]::circuits::constraints::ConstraintSystem<ark_ff[a13e8b7b950a1af0]::fields::models::fp::Fp<ark_ff[a13e8b7b950a1af0]::fields::models::fp::montgomery_backend::MontBackend<mina_curves[3dcfccd3d8eed801]::pasta::fields::fp::FqConfig, 4usize>, 4usize>> as serde[235ce3947ecc5304]::ser::Serialize>::serialize::<&mut rmp_serde[f1fcf3a1ac4e2ca5]::encode::Serializer<&mut alloc[e4f3d144e99f0649]::vec::Vec<u8>>> (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[863]:0x35cee0)
+    at kimchi_wasm.wasm.<kimchi[4ec846ab305322d3]::prover_index::ProverIndex<55usize, ark_ec[d7c778f7aa28d4c8]::models::short_weierstrass::affine::Affine<mina_curves[3dcfccd3d8eed801]::pasta::curves::vesta::VestaParameters>, poly_commitment[31319f97967dc40d]::ipa::SRS<ark_ec[d7c778f7aa28d4c8]::models::short_weierstrass::affine::Affine<mina_curves[3dcfccd3d8eed801]::pasta::curves::vesta::VestaParameters>>> as serde[235ce3947ecc5304]::ser::Serialize>::serialize::<&mut rmp_serde[f1fcf3a1ac4e2ca5]::encode::Serializer<&mut alloc[e4f3d144e99f0649]::vec::Vec<u8>>> (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[1069]:0x3a2b79)
+    at kimchi_wasm.wasm.kimchi_wasm[f6b30211f47c0301]::pasta_fp_plonk_index::caml_pasta_fp_plonk_index_encode (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[4327]:0x56bced)
+    at kimchi_wasm.wasm.caml_pasta_fp_plonk_index_encode (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[3765]:0x540e4e)
+    at kimchi_wasm.wasm.caml_pasta_fp_plonk_index_encode multivalue shim (wasm://wasm/kimchi_wasm.wasm-03974d3e:wasm-function[6330]:0x5c48ae)
+    at module.exports.caml_pasta_fp_plonk_index_encode (o1js/dist/node/bindings/compiled/node_bindings/kimchi_wasm.cjs:530:22)
+    at encodeProverKey (o1js/src/lib/proof-system/prover-keys.ts:100:19)
+    at write_ (o1js/src/lib/proof-system/zkprogram.ts:781:48)
+    at step_pk (src/bindings/ocaml/lib/pickles_bindings.ml:487:7)
+    at spec (src/bindings/ocaml/lib/pickles_bindings.ml:437:32)
+    at filter_map$1 (ocaml/base/list.ml:809:5)
+    at write$1 (src/bindings/ocaml/lib/pickles_bindings.ml:434:9)
+    at write$0 (src/mina/src/lib/key_cache/key_cache.ml:139:23)
+    at value (src/mina/src/lib/crypto/pickles/cache.ml:126:14)
+    at <anonymous> (src/mina/src/lib/concurrency/promise/js/promise.js:22:37)
+
+Node.js v22.19.0
